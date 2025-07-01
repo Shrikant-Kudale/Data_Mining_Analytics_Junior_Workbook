@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "date": "2025-07-01",
+  "topic": "Knowledge Discovery in Databases (KDD) & CRISP-DM Lifecycle",
+  "commit_messages": [
+    "Add Day-01 README on KDD and CRISP-DM",
+    "Create mining_lab.py with synthetic churn data",
+    "Implement CRISP-DM phase functions",
+    "Add accuracy evaluation step",
+    "Add metadata.json for Day-01"
+  ]
+}
