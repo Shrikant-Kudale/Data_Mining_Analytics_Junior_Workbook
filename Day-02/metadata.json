@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-07-02",
+  "topic": "Attribute Types — Nominal, Ordinal, Interval & Ratio Scales",
+  "commit_messages": [
+    "Add Day-02 README on attribute scales",
+    "Build mixed-type DataFrame in mining_lab.py",
+    "Add ordinal categorical handling",
+    "Demonstrate interval vs ratio ratios",
+    "Add metadata.json for Day-02"
+  ]
+}
