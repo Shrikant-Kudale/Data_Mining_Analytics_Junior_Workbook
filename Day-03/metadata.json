@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-07-03",
+  "topic": "Descriptive Statistics — Mean, Median, Mode, Variance, Skewness & Kurtosis (`pandas`)",
+  "commit_messages": [
+    "Add Day-03 README on descriptive statistics",
+    "Generate skewed synthetic salary data",
+    "Add summarize helper with pandas",
+    "Cross-check skew and kurtosis with scipy.stats",
+    "Add metadata.json for Day-03"
+  ]
+}
