@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-07-04",
+  "topic": "Data Cleaning — Handling Missing Values (MCAR, MAR, Imputation Strategies)",
+  "commit_messages": [
+    "Add Day-04 README on missing data",
+    "Simulate MCAR and MAR masks",
+    "Add SimpleImputer strategies",
+    "Add KNNImputer and RMSE comparison",
+    "Add metadata.json for Day-04"
+  ]
+}
