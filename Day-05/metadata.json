@@ -1,0 +1,12 @@
+{
+  "day": 5,
+  "date": "2025-07-05",
+  "topic": "Outlier Detection — IQR Tukey Fences & Z-Score Filtering (`scipy.stats`)",
+  "commit_messages": [
+    "Add Day-05 README on outlier detection",
+    "Create response-time data with injected outliers",
+    "Implement IQR Tukey fences",
+    "Add Z-score and modified Z-score filters",
+    "Add metadata.json for Day-05"
+  ]
+}
