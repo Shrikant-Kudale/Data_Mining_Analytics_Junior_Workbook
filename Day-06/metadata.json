@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-07-06",
+  "topic": "Data Transformation — Min-Max Normalization, Z-Score Standardization & Log Scaling",
+  "commit_messages": [
+    "Add Day-06 README on transformations",
+    "Implement manual Min-Max and Z-score",
+    "Verify against sklearn scalers",
+    "Add log1p scaling for skewed counts",
+    "Add metadata.json for Day-06"
+  ]
+}
