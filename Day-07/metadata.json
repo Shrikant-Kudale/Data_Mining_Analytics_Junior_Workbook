@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-07-07",
+  "topic": "Discretization & Binning — Equal-Width, Equal-Frequency & Quantile Cuts (`pandas.qcut`)",
+  "commit_messages": [
+    "Add Day-07 README on discretization",
+    "Add equal-width binning with pd.cut",
+    "Add equal-frequency binning with pd.qcut",
+    "Add custom labels and bin-mean smoothing",
+    "Add metadata.json for Day-07"
+  ]
+}
