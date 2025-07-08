@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-07-08",
+  "topic": "Similarity & Dissimilarity Measures — Euclidean, Manhattan, Minkowski & Cosine",
+  "commit_messages": [
+    "Add Day-08 README on distance measures",
+    "Implement Euclidean and Manhattan in numpy",
+    "Add Minkowski and cosine similarity",
+    "Verify against scipy.spatial.distance",
+    "Add metadata.json for Day-08"
+  ]
+}
