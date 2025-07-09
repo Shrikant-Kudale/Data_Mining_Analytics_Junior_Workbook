@@ -1,0 +1,12 @@
+{
+  "day": 9,
+  "date": "2025-07-09",
+  "topic": "Binary & Set Similarity — Jaccard Coefficient & Hamming Distance",
+  "commit_messages": [
+    "Add Day-09 README on Jaccard and Hamming",
+    "Build set-based Jaccard similarity matrix",
+    "Convert sets to binary vectors",
+    "Compare SMC with Jaccard and add Hamming",
+    "Add metadata.json for Day-09"
+  ]
+}
