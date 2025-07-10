@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-07-10",
+  "topic": "Correlation Analysis — Pearson's $r$, Spearman's Rank $\\rho$ & Chi-Square $\\chi^2$ Test",
+  "commit_messages": [
+    "Add Day-10 README on correlation tests",
+    "Add Pearson correlation with manual check",
+    "Add Spearman rank correlation",
+    "Add chi-square independence test",
+    "Add metadata.json for Day-10"
+  ]
+}
