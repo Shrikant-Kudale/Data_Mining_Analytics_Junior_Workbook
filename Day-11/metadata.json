@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-07-11",
+  "topic": "Dimensionality Reduction Intuition — Variance Threshold & PCA Basics (`sklearn.decomposition`)",
+  "commit_messages": [
+    "Add Day-11 README on dimensionality reduction",
+    "Build correlated synthetic features",
+    "Apply VarianceThreshold",
+    "Fit PCA and read explained variance",
+    "Add metadata.json for Day-11"
+  ]
+}
