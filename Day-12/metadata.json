@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-07-12",
+  "topic": "Data Warehousing Basics — OLAP Cubes, Roll-Up, Drill-Down, Slice & Dice (`pandas.pivot_table`)",
+  "commit_messages": [
+    "Add Day-12 README on OLAP",
+    "Generate synthetic sales fact table",
+    "Build pivot_table cube",
+    "Implement roll-up and drill-down",
+    "Add slice, dice and margins; add metadata.json for Day-12"
+  ]
+}
