@@ -62,3 +62,5 @@ python mining_lab.py
 > Revision note 4: Added a suggestion to compare results with a library implementation.
 
 > Revision note 5: Polished the practice exercises and key takeaways.
+
+> Revision note 6: Re-read the lab output and added interpretation hints.
