@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-07-13",
+  "topic": "Market Basket Analysis — Support, Confidence & Lift Formulas",
+  "commit_messages": [
+    "Add Day-13 README on association metrics",
+    "Create transaction list and support function",
+    "Add confidence and lift functions",
+    "Evaluate example rules and strong-rule filter",
+    "Add metadata.json for Day-13"
+  ]
+}
