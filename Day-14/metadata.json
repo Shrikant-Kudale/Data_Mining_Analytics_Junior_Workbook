@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-07-14",
+  "topic": "Apriori Algorithm — Frequent Itemset Generation & Pruning Principle",
+  "commit_messages": [
+    "Add Day-14 README on Apriori",
+    "Add support counting helper",
+    "Implement join and prune steps",
+    "Add frequent itemset output and rule generation",
+    "Add metadata.json for Day-14"
+  ]
+}
