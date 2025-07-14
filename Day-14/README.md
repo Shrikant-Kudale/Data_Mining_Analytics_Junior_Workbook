@@ -61,3 +61,5 @@ python mining_lab.py
 > Revision note 2: Added a reminder to re-run the lab after changing the random seed.
 
 > Revision note 3: Reviewed formulas and verified notation against course notes.
+
+> Revision note 4: Added a suggestion to compare results with a library implementation.
