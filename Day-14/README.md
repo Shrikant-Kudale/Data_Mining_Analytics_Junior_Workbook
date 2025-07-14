@@ -57,3 +57,5 @@ python mining_lab.py
 [← Day-13](../Day-13/README.md) | [Back to workbook](../README.md) | [Day-15 →](../Day-15/README.md)
 
 > Revision note 1: Clarified the learning objectives and tightened the wording.
+
+> Revision note 2: Added a reminder to re-run the lab after changing the random seed.
