@@ -1,0 +1,12 @@
+{
+  "day": 15,
+  "date": "2025-07-15",
+  "topic": "FP-Growth Intuition — FP-Tree Compression Without Candidate Generation",
+  "commit_messages": [
+    "Add Day-15 README on FP-Growth",
+    "Add Node class and frequency ordering",
+    "Build FP-tree from transactions",
+    "Print tree and node-link header table",
+    "Add prefix-path extraction and metadata.json for Day-15"
+  ]
+}
