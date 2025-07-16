@@ -1,0 +1,12 @@
+{
+  "day": 16,
+  "date": "2025-07-16",
+  "topic": "Sequential Pattern Mining — GSP & Customer Purchase Sequence Discovery",
+  "commit_messages": [
+    "Add Day-16 README on sequential patterns",
+    "Create customer purchase sequences",
+    "Implement subsequence support counting",
+    "Add GSP join and prune loop",
+    "Print next-purchase rules and add metadata.json for Day-16"
+  ]
+}
