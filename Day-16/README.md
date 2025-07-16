@@ -65,3 +65,5 @@ python mining_lab.py
 > Revision note 5: Polished the practice exercises and key takeaways.
 
 > Revision note 6: Re-read the lab output and added interpretation hints.
+
+> Revision note 7: Clarified the learning objectives and tightened the wording.
