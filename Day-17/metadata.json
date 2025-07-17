@@ -1,0 +1,12 @@
+{
+  "day": 17,
+  "date": "2025-07-17",
+  "topic": "Classification Foundations — Entropy & Information Gain (ID3 Split Criterion)",
+  "commit_messages": [
+    "Add Day-17 README on entropy and information gain",
+    "Create the 14-row weather dataset",
+    "Implement entropy function",
+    "Add information gain and ranking",
+    "Add metadata.json for Day-17"
+  ]
+}
