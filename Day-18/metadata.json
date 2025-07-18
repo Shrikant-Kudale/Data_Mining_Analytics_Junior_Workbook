@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-07-18",
+  "topic": "Gini Impurity & Gain Ratio (CART & C4.5 Decision Tree Splitting)",
+  "commit_messages": [
+    "Add Day-18 README on Gini and gain ratio",
+    "Reuse weather data and add a unique id column",
+    "Implement Gini and split information",
+    "Compare IG, Gini gain and gain ratio",
+    "Add sklearn Gini tree and metadata.json for Day-18"
+  ]
+}
