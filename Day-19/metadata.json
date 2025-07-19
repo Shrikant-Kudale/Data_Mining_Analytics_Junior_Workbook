@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-07-19",
+  "topic": "Decision Tree Overfitting, Pre-Pruning & Cost-Complexity Post-Pruning (`sklearn.tree`)",
+  "commit_messages": [
+    "Add Day-19 README on overfitting and pruning",
+    "Generate noisy classification data",
+    "Show overfitting with a full tree",
+    "Add pre-pruning parameter sweep",
+    "Add cost-complexity pruning and metadata.json for Day-19"
+  ]
+}
