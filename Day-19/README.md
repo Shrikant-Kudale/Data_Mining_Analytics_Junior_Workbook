@@ -56,3 +56,5 @@ python mining_lab.py
 > Revision note 1: Clarified the learning objectives and tightened the wording.
 
 > Revision note 2: Added a reminder to re-run the lab after changing the random seed.
+
+> Revision note 3: Reviewed formulas and verified notation against course notes.
