@@ -1,0 +1,12 @@
+{
+  "day": 20,
+  "date": "2025-07-20",
+  "topic": "Rule-Based Classification — Sequential Covering & RIPPER/1R Rules",
+  "commit_messages": [
+    "Add Day-20 README on rule-based classifiers",
+    "Create buyer dataset",
+    "Implement 1R rule learner",
+    "Implement sequential covering rule growth",
+    "Add metadata.json for Day-20"
+  ]
+}
