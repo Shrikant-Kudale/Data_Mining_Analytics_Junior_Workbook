@@ -1,0 +1,12 @@
+{
+  "day": 21,
+  "date": "2025-07-21",
+  "topic": "Instance-Based Mining — K-Nearest Neighbors (KNN) & KD-Tree Basics (`sklearn.neighbors`)",
+  "commit_messages": [
+    "Add Day-21 README on KNN and KD-trees",
+    "Generate three-class blob dataset",
+    "Implement manual KNN predictor",
+    "Sweep k with KNeighborsClassifier",
+    "Add KDTree query and metadata.json for Day-21"
+  ]
+}
