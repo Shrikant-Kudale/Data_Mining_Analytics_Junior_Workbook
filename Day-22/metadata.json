@@ -1,0 +1,12 @@
+{
+  "day": 22,
+  "date": "2025-07-22",
+  "topic": "Classifier Evaluation — Confusion Matrix, Precision, Recall, F1 & ROC-AUC",
+  "commit_messages": [
+    "Add Day-22 README on classifier evaluation",
+    "Train logistic regression on synthetic data",
+    "Compute manual confusion metrics",
+    "Add threshold sweep",
+    "Add ROC-AUC and metadata.json for Day-22"
+  ]
+}
