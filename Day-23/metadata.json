@@ -1,0 +1,12 @@
+{
+  "day": 23,
+  "date": "2025-07-23",
+  "topic": "Handling Imbalanced Datasets — Undersampling, Oversampling & Class Weights",
+  "commit_messages": [
+    "Add Day-23 README on imbalanced data",
+    "Generate 95/5 imbalanced dataset",
+    "Add baseline and class-weight models",
+    "Implement under- and oversampling",
+    "Add metadata.json for Day-23"
+  ]
+}
