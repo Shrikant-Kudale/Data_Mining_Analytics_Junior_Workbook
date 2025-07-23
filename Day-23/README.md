@@ -61,3 +61,5 @@ python mining_lab.py
 > Revision note 3: Reviewed formulas and verified notation against course notes.
 
 > Revision note 4: Added a suggestion to compare results with a library implementation.
+
+> Revision note 5: Polished the practice exercises and key takeaways.
