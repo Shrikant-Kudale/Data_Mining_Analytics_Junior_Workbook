@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-07-24",
+  "topic": "Partitioning Clustering — K-Means Algorithm & Elbow Method (`sklearn.cluster`)",
+  "commit_messages": [
+    "Add Day-24 README on K-Means",
+    "Generate four-blob dataset",
+    "Add elbow method loop",
+    "Add silhouette scores for each k",
+    "Fit final model and add metadata.json for Day-24"
+  ]
+}
