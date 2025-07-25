@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-07-25",
+  "topic": "K-Medoids (PAM) & Cluster Validation Metrics (Silhouette & Davies-Bouldin)",
+  "commit_messages": [
+    "Add Day-25 README on K-Medoids and validation",
+    "Generate blobs with an injected outlier",
+    "Implement simple k-medoids",
+    "Compare with KMeans using silhouette and Davies-Bouldin",
+    "Add metadata.json for Day-25"
+  ]
+}
