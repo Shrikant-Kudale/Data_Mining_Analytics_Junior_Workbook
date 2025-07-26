@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-07-26",
+  "topic": "Hierarchical Clustering — Agglomerative Single, Complete & Ward Linkage",
+  "commit_messages": [
+    "Add Day-26 README on hierarchical clustering",
+    "Generate blob and moon datasets",
+    "Compare linkage methods with scipy",
+    "Add AgglomerativeClustering cross-check",
+    "Add metadata.json for Day-26"
+  ]
+}
