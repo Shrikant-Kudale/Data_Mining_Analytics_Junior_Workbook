@@ -1,0 +1,12 @@
+{
+  "day": 27,
+  "date": "2025-07-27",
+  "topic": "Density-Based Clustering — DBSCAN ($\\epsilon$, `MinPts`, Core/Border/Noise Points)",
+  "commit_messages": [
+    "Add Day-27 README on DBSCAN",
+    "Generate moons with injected noise points",
+    "Fit DBSCAN and label core, border, noise",
+    "Add eps sweep and k-distance heuristic",
+    "Add metadata.json for Day-27"
+  ]
+}
