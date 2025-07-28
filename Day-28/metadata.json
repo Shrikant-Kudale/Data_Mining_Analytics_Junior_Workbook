@@ -1,0 +1,12 @@
+{
+  "day": 28,
+  "date": "2025-07-28",
+  "topic": "Anomaly Detection — Isolation Forest & Local Outlier Factor (LOF)",
+  "commit_messages": [
+    "Add Day-28 README on anomaly detection",
+    "Create Gaussian inliers with scattered anomalies",
+    "Fit IsolationForest and read scores",
+    "Fit LocalOutlierFactor",
+    "Add precision/recall evaluation and metadata.json for Day-28"
+  ]
+}
