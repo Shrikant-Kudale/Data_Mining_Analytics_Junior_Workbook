@@ -54,3 +54,5 @@ python mining_lab.py
 
 ---
 [← Day-27](../Day-27/README.md) | [Back to workbook](../README.md) | [Day-29 →](../Day-29/README.md)
+
+> Revision note 1: Clarified the learning objectives and tightened the wording.
