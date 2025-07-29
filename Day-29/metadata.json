@@ -1,0 +1,12 @@
+{
+  "day": 29,
+  "date": "2025-07-29",
+  "topic": "Web & Text Mining Basics — TF-IDF Document Term Matrices (`sklearn.feature_extraction`)",
+  "commit_messages": [
+    "Add Day-29 README on TF-IDF",
+    "Create small document corpus",
+    "Build count matrix with CountVectorizer",
+    "Verify manual TF-IDF against TfidfVectorizer",
+    "Add cosine search and metadata.json for Day-29"
+  ]
+}
