@@ -1,0 +1,12 @@
+{
+  "day": 31,
+  "date": "2025-07-31",
+  "topic": "Capstone — Retail Transaction Market Basket & Customer Clustering Pipeline",
+  "commit_messages": [
+    "Add Day-31 README for the capstone",
+    "Generate synthetic retail baskets",
+    "Mine item pairs with support and lift",
+    "Engineer customer features and cluster with KMeans",
+    "Add action summary and metadata.json for Day-31"
+  ]
+}
