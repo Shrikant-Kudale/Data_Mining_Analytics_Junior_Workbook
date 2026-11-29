@@ -11,13 +11,11 @@ CRISP-DM · data cleaning · outlier detection · scaling and binning · similar
 ```
 Data-Mining-Analytics-Junior-Workbook/
 ├── README.md
-├── repo_metadata.json
-├── backdate_commit_pipeline.py
 ├── requirements.txt
 └── Day-01/ ... Day-31/
     ├── README.md        # concepts, formulas, library examples, exercises
     ├── mining_lab.py    # standalone lab (synthetic data inline)
-    └── metadata.json    # day, date, topic, commit_messages
+    └── metadata.json    
 ```
 
 ## Quick start
