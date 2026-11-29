@@ -63,20 +63,3 @@ python mining_lab.py
 | 29 | 2025-07-29 | [Web & Text Mining Basics — TF-IDF Document Term Matrices (`sklearn.feature_extraction`)](Day-29/README.md) |
 | 30 | 2025-07-30 | [RFM (Recency, Frequency, Monetary) Customer Segmentation Analytics](Day-30/README.md) |
 | 31 | 2025-07-31 | [Capstone — Retail Transaction Market Basket & Customer Clustering Pipeline](Day-31/README.md) |
-
-## Backdated commit pipeline
-
-`backdate_commit_pipeline.py` creates a Git history that follows the curriculum dates. Create an **empty** GitHub repository first, then run:
-
-```bash
-python backdate_commit_pipeline.py
-```
-
-It will:
-
-1. Remove a stale `.git/index.lock`, run `git init` and `git branch -M main` if needed, and make sure `user.name` / `user.email` are set.
-2. Ask for the GitHub repository URL, the minimum commits per day (default 2) and the maximum commits per day (default 5).
-3. Walk through `2025-07-01` to `2025-07-31`, staging files step by step with sorted daytime timestamps in the `+05:30` timezone.
-4. Print a summary table and ask whether to push to `origin main`.
-
-> Use backdated commits only for your own practice repository and be transparent about it if you share the repo.
